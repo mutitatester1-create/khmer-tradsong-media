@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05",
- "count": 197,
+ "updated": "2026-12-06",
+ "count": 173,
  "songs": [
   {
    "id": 1,
@@ -1396,43 +1396,10 @@
    "image": "wedding/img/wd-084.jpg"
   },
   {
-   "id": 1085,
-   "key": "wd-085",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៥",
-   "category": "clip",
-   "file": "wedding/wd-085.mp3",
-   "duration": 59,
-   "size": 974704,
-   "image": "wedding/img/wd-085.jpg"
-  },
-  {
-   "id": 1086,
-   "key": "wd-086",
-   "group": "wedding",
-   "title": "ភ្លេងអាពាហ៍ពិពាហ៍ខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-086.mp3",
-   "duration": 55,
-   "size": 933840,
-   "image": "wedding/img/wd-086.jpg"
-  },
-  {
-   "id": 1087,
-   "key": "wd-087",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៦",
-   "category": "clip",
-   "file": "wedding/wd-087.mp3",
-   "duration": 27,
-   "size": 482020,
-   "image": "wedding/img/wd-087.jpg"
-  },
-  {
    "id": 1088,
    "key": "wd-088",
    "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៧",
+   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៥",
    "category": "wedding",
    "file": "wedding/wd-088.mp3",
    "duration": 202,
@@ -1451,94 +1418,6 @@
    "image": "wedding/img/wd-089.jpg"
   },
   {
-   "id": 1090,
-   "key": "wd-090",
-   "group": "wedding",
-   "title": "ភ្លេងការអាពាហ៍ពិពាហ៍ខ្មែរ ២",
-   "category": "clip",
-   "file": "wedding/wd-090.mp3",
-   "duration": 46,
-   "size": 835722,
-   "image": "wedding/img/wd-090.jpg"
-  },
-  {
-   "id": 1091,
-   "key": "wd-091",
-   "group": "wedding",
-   "title": "ភ្លេងទំនៀមទម្លាប់អាពាហ៍ពិពាហ៍ខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-091.mp3",
-   "duration": 19,
-   "size": 325861,
-   "image": "wedding/img/wd-091.jpg"
-  },
-  {
-   "id": 1092,
-   "key": "wd-092",
-   "group": "wedding",
-   "title": "ចម្រៀងអាពាហ៍ពិពាហ៍ប្រពៃណីខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-092.mp3",
-   "duration": 93,
-   "size": 1515406,
-   "image": "wedding/img/wd-092.jpg"
-  },
-  {
-   "id": 1093,
-   "key": "wd-093",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៨",
-   "category": "clip",
-   "file": "wedding/wd-093.mp3",
-   "duration": 7,
-   "size": 176042,
-   "image": "wedding/img/wd-093.jpg"
-  },
-  {
-   "id": 1094,
-   "key": "wd-094",
-   "group": "wedding",
-   "title": "ភ្លេងការពិធីអាពាហ៍ពិពាហ៍ខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-094.mp3",
-   "duration": 17,
-   "size": 284915,
-   "image": "wedding/img/wd-094.jpg"
-  },
-  {
-   "id": 1095,
-   "key": "wd-095",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ៩",
-   "category": "clip",
-   "file": "wedding/wd-095.mp3",
-   "duration": 20,
-   "size": 367653,
-   "image": "wedding/img/wd-095.jpg"
-  },
-  {
-   "id": 1096,
-   "key": "wd-096",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ១០",
-   "category": "clip",
-   "file": "wedding/wd-096.mp3",
-   "duration": 54,
-   "size": 869306,
-   "image": "wedding/img/wd-096.jpg"
-  },
-  {
-   "id": 1097,
-   "key": "wd-097",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ១១",
-   "category": "clip",
-   "file": "wedding/wd-097.mp3",
-   "duration": 59,
-   "size": 987369,
-   "image": "wedding/img/wd-097.jpg"
-  },
-  {
    "id": 1098,
    "key": "wd-098",
    "group": "wedding",
@@ -1553,7 +1432,7 @@
    "id": 1099,
    "key": "wd-099",
    "group": "wedding",
-   "title": "ភ្លេងការអាពាហ៍ពិពាហ៍ខ្មែរ ៣",
+   "title": "ភ្លេងការអាពាហ៍ពិពាហ៍ខ្មែរ ២",
    "category": "wedding",
    "file": "wedding/wd-099.mp3",
    "duration": 249,
@@ -1570,39 +1449,6 @@
    "duration": 228,
    "size": 3722457,
    "image": "wedding/img/wd-100.jpg"
-  },
-  {
-   "id": 1101,
-   "key": "wd-101",
-   "group": "wedding",
-   "title": "ផ្កាដែលមានតម្លៃបំផុត",
-   "category": "clip",
-   "file": "wedding/wd-101.mp3",
-   "duration": 59,
-   "size": 1010697,
-   "image": "wedding/img/wd-101.jpg"
-  },
-  {
-   "id": 1102,
-   "key": "wd-102",
-   "group": "wedding",
-   "title": "ភ្លេងការប្រពៃណីខ្មែរ ១២",
-   "category": "clip",
-   "file": "wedding/wd-102.mp3",
-   "duration": 59,
-   "size": 953608,
-   "image": "wedding/img/wd-102.jpg"
-  },
-  {
-   "id": 1103,
-   "key": "wd-103",
-   "group": "wedding",
-   "title": "អាំអើយស្រីអាំ",
-   "category": "clip",
-   "file": "wedding/wd-103.mp3",
-   "duration": 94,
-   "size": 790459,
-   "image": "wedding/img/wd-103.jpg"
   },
   {
    "id": 1104,
@@ -1781,17 +1627,6 @@
    "image": "wedding/img/wd-119.jpg"
   },
   {
-   "id": 1120,
-   "key": "wd-120",
-   "group": "wedding",
-   "title": "ហោមរោង",
-   "category": "clip",
-   "file": "wedding/wd-120.mp3",
-   "duration": 58,
-   "size": 984252,
-   "image": "wedding/img/wd-120.jpg"
-  },
-  {
    "id": 1121,
    "key": "wd-121",
    "group": "wedding",
@@ -1801,72 +1636,6 @@
    "duration": 1382,
    "size": 22173967,
    "image": "wedding/img/wd-121.jpg"
-  },
-  {
-   "id": 1122,
-   "key": "wd-122",
-   "group": "wedding",
-   "title": "សំនៀងរនាតឯក ភ្លេងខ្មែរតម្បាញ",
-   "category": "clip",
-   "file": "wedding/wd-122.mp3",
-   "duration": 42,
-   "size": 735870,
-   "image": "wedding/img/wd-122.jpg"
-  },
-  {
-   "id": 1123,
-   "key": "wd-123",
-   "group": "wedding",
-   "title": "សត្វរំពេរ",
-   "category": "clip",
-   "file": "wedding/wd-123.mp3",
-   "duration": 60,
-   "size": 1270512,
-   "image": "wedding/img/wd-123.jpg"
-  },
-  {
-   "id": 1124,
-   "key": "wd-124",
-   "group": "wedding",
-   "title": "កុំភ្លេចអូនណា ប្រុសស្នេហាអើយ",
-   "category": "clip",
-   "file": "wedding/wd-124.mp3",
-   "duration": 58,
-   "size": 995298,
-   "image": "wedding/img/wd-124.jpg"
-  },
-  {
-   "id": 1125,
-   "key": "wd-125",
-   "group": "wedding",
-   "title": "បេះផ្កាស្លា",
-   "category": "clip",
-   "file": "wedding/wd-125.mp3",
-   "duration": 59,
-   "size": 1015805,
-   "image": "wedding/img/wd-125.jpg"
-  },
-  {
-   "id": 1126,
-   "key": "wd-126",
-   "group": "wedding",
-   "title": "ភ្លេងកន្ទ្រឹមប្រពៃណីខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-126.mp3",
-   "duration": 58,
-   "size": 934535,
-   "image": "wedding/img/wd-126.jpg"
-  },
-  {
-   "id": 1127,
-   "key": "wd-127",
-   "group": "wedding",
-   "title": "ឧបករណ៍ភ្លេងបុរាណខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-127.mp3",
-   "duration": 50,
-   "size": 874028,
-   "image": "wedding/img/wd-127.jpg"
   },
   {
    "id": 1128,
@@ -1880,17 +1649,6 @@
    "image": "wedding/img/wd-128.jpg"
   },
   {
-   "id": 1129,
-   "key": "wd-129",
-   "group": "wedding",
-   "title": "ភ្លេងពិណពាទ្យខ្មែរបុរាណ",
-   "category": "clip",
-   "file": "wedding/wd-129.mp3",
-   "duration": 59,
-   "size": 1003466,
-   "image": "wedding/img/wd-129.jpg"
-  },
-  {
    "id": 1130,
    "key": "wd-130",
    "group": "wedding",
@@ -1899,26 +1657,6 @@
    "file": "wedding/wd-130.mp3",
    "duration": 414,
    "size": 6626278
-  },
-  {
-   "id": 1131,
-   "key": "wd-131",
-   "group": "wedding",
-   "title": "ភ្លេងបុរាណប្រពៃណីខ្មែរ",
-   "category": "clip",
-   "file": "wedding/wd-131.mp3",
-   "duration": 91,
-   "size": 1461068
-  },
-  {
-   "id": 1132,
-   "key": "wd-132",
-   "group": "wedding",
-   "title": "សំនៀងខ្លុយខ្មែរបុរាណ",
-   "category": "clip",
-   "file": "wedding/wd-132.mp3",
-   "duration": 110,
-   "size": 1775485
   },
   {
    "id": 1133,
