@@ -479,8 +479,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-001.mp3",
    "duration": 591,
-   "size": 16107692,
-   "image": "wedding/img/wd-001.jpg"
+   "size": 16107692
   },
   {
    "id": 1002,
@@ -490,8 +489,7 @@
    "category": "classic",
    "file": "wedding/wd-002.mp3",
    "duration": 1410,
-   "size": 42344920,
-   "image": "wedding/img/wd-002.jpg"
+   "size": 42344920
   },
   {
    "id": 1003,
@@ -501,8 +499,7 @@
    "category": "wedding",
    "file": "wedding/wd-003.mp3",
    "duration": 330,
-   "size": 10450565,
-   "image": "wedding/img/wd-003.jpg"
+   "size": 10450565
   },
   {
    "id": 1004,
@@ -512,8 +509,7 @@
    "category": "classic",
    "file": "wedding/wd-004.mp3",
    "duration": 1639,
-   "size": 46320030,
-   "image": "wedding/img/wd-004.jpg"
+   "size": 46320030
   },
   {
    "id": 1005,
@@ -523,8 +519,7 @@
    "category": "wedding",
    "file": "wedding/wd-005.mp3",
    "duration": 316,
-   "size": 6655541,
-   "image": "wedding/img/wd-005.jpg"
+   "size": 6655541
   },
   {
    "id": 1006,
@@ -534,8 +529,7 @@
    "category": "classic",
    "file": "wedding/wd-006.mp3",
    "duration": 5,
-   "size": 218170,
-   "image": "wedding/img/wd-006.jpg"
+   "size": 218170
   },
   {
    "id": 1007,
@@ -545,8 +539,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-007.mp3",
    "duration": 1080,
-   "size": 21070997,
-   "image": "wedding/img/wd-007.jpg"
+   "size": 21070997
   },
   {
    "id": 1008,
@@ -556,8 +549,7 @@
    "category": "solo",
    "file": "wedding/wd-008.mp3",
    "duration": 284,
-   "size": 7280778,
-   "image": "wedding/img/wd-008.jpg"
+   "size": 7280778
   },
   {
    "id": 1009,
@@ -567,8 +559,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-009.mp3",
    "duration": 3240,
-   "size": 57442671,
-   "image": "wedding/img/wd-009.jpg"
+   "size": 57442671
   },
   {
    "id": 1010,
@@ -578,8 +569,7 @@
    "category": "wedding",
    "file": "wedding/wd-010.mp3",
    "duration": 2141,
-   "size": 41562607,
-   "image": "wedding/img/wd-010.jpg"
+   "size": 41562607
   },
   {
    "id": 1011,
@@ -589,8 +579,7 @@
    "category": "wedding",
    "file": "wedding/wd-011.mp3",
    "duration": 1704,
-   "size": 49373800,
-   "image": "wedding/img/wd-011.jpg"
+   "size": 49373800
   },
   {
    "id": 1012,
@@ -600,8 +589,7 @@
    "category": "wedding",
    "file": "wedding/wd-012.mp3",
    "duration": 184,
-   "size": 5122117,
-   "image": "wedding/img/wd-012.jpg"
+   "size": 5122117
   },
   {
    "id": 1013,
@@ -611,8 +599,7 @@
    "category": "solo",
    "file": "wedding/wd-013.mp3",
    "duration": 521,
-   "size": 17860592,
-   "image": "wedding/img/wd-013.jpg"
+   "size": 17860592
   },
   {
    "id": 1014,
@@ -622,8 +609,7 @@
    "category": "classic",
    "file": "wedding/wd-014.mp3",
    "duration": 212,
-   "size": 6873790,
-   "image": "wedding/img/wd-014.jpg"
+   "size": 6873790
   },
   {
    "id": 1015,
@@ -633,8 +619,7 @@
    "category": "wedding",
    "file": "wedding/wd-015.mp3",
    "duration": 409,
-   "size": 12242290,
-   "image": "wedding/img/wd-015.jpg"
+   "size": 12242290
   },
   {
    "id": 1016,
@@ -644,8 +629,7 @@
    "category": "wedding",
    "file": "wedding/wd-016.mp3",
    "duration": 1798,
-   "size": 37181090,
-   "image": "wedding/img/wd-016.jpg"
+   "size": 37181090
   },
   {
    "id": 1017,
@@ -655,8 +639,7 @@
    "category": "mohori",
    "file": "wedding/wd-017.mp3",
    "duration": 275,
-   "size": 8228602,
-   "image": "wedding/img/wd-017.jpg"
+   "size": 8228602
   },
   {
    "id": 1018,
@@ -666,8 +649,7 @@
    "category": "classic",
    "file": "wedding/wd-018.mp3",
    "duration": 1790,
-   "size": 54879740,
-   "image": "wedding/img/wd-018.jpg"
+   "size": 54879740
   },
   {
    "id": 1019,
@@ -677,8 +659,7 @@
    "category": "classic",
    "file": "wedding/wd-019.mp3",
    "duration": 204,
-   "size": 4479472,
-   "image": "wedding/img/wd-019.jpg"
+   "size": 4479472
   },
   {
    "id": 1020,
@@ -688,8 +669,7 @@
    "category": "classic",
    "file": "wedding/wd-020.mp3",
    "duration": 1682,
-   "size": 48643112,
-   "image": "wedding/img/wd-020.jpg"
+   "size": 48643112
   },
   {
    "id": 1021,
@@ -699,8 +679,7 @@
    "category": "classic",
    "file": "wedding/wd-021.mp3",
    "duration": 1024,
-   "size": 20906252,
-   "image": "wedding/img/wd-021.jpg"
+   "size": 20906252
   },
   {
    "id": 1022,
@@ -710,8 +689,7 @@
    "category": "wedding",
    "file": "wedding/wd-022.mp3",
    "duration": 2251,
-   "size": 46326612,
-   "image": "wedding/img/wd-022.jpg"
+   "size": 46326612
   },
   {
    "id": 1023,
@@ -721,8 +699,7 @@
    "category": "mohori",
    "file": "wedding/wd-023.mp3",
    "duration": 280,
-   "size": 10566082,
-   "image": "wedding/img/wd-023.jpg"
+   "size": 10566082
   },
   {
    "id": 1024,
@@ -732,8 +709,7 @@
    "category": "solo",
    "file": "wedding/wd-024.mp3",
    "duration": 340,
-   "size": 10121308,
-   "image": "wedding/img/wd-024.jpg"
+   "size": 10121308
   },
   {
    "id": 1025,
@@ -743,8 +719,7 @@
    "category": "wedding",
    "file": "wedding/wd-025.mp3",
    "duration": 449,
-   "size": 13810788,
-   "image": "wedding/img/wd-025.jpg"
+   "size": 13810788
   },
   {
    "id": 1026,
@@ -754,8 +729,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-026.mp3",
    "duration": 348,
-   "size": 10585549,
-   "image": "wedding/img/wd-026.jpg"
+   "size": 10585549
   },
   {
    "id": 1027,
@@ -765,8 +739,7 @@
    "category": "wedding",
    "file": "wedding/wd-027.mp3",
    "duration": 237,
-   "size": 4527742,
-   "image": "wedding/img/wd-027.jpg"
+   "size": 4527742
   },
   {
    "id": 1028,
@@ -776,8 +749,7 @@
    "category": "wedding",
    "file": "wedding/wd-028.mp3",
    "duration": 258,
-   "size": 8791251,
-   "image": "wedding/img/wd-028.jpg"
+   "size": 8791251
   },
   {
    "id": 1029,
@@ -787,8 +759,7 @@
    "category": "classic",
    "file": "wedding/wd-029.mp3",
    "duration": 293,
-   "size": 8574667,
-   "image": "wedding/img/wd-029.jpg"
+   "size": 8574667
   },
   {
    "id": 1030,
@@ -798,8 +769,7 @@
    "category": "mohori",
    "file": "wedding/wd-030.mp3",
    "duration": 604,
-   "size": 16861508,
-   "image": "wedding/img/wd-030.jpg"
+   "size": 16861508
   },
   {
    "id": 1031,
@@ -809,8 +779,7 @@
    "category": "wedding",
    "file": "wedding/wd-031.mp3",
    "duration": 2718,
-   "size": 61787476,
-   "image": "wedding/img/wd-031.jpg"
+   "size": 61787476
   },
   {
    "id": 1032,
@@ -820,8 +789,7 @@
    "category": "wedding",
    "file": "wedding/wd-032.mp3",
    "duration": 306,
-   "size": 6915958,
-   "image": "wedding/img/wd-032.jpg"
+   "size": 6915958
   },
   {
    "id": 1033,
@@ -831,8 +799,7 @@
    "category": "wedding",
    "file": "wedding/wd-033.mp3",
    "duration": 835,
-   "size": 21759017,
-   "image": "wedding/img/wd-033.jpg"
+   "size": 21759017
   },
   {
    "id": 1034,
@@ -842,8 +809,7 @@
    "category": "classic",
    "file": "wedding/wd-034.mp3",
    "duration": 1379,
-   "size": 39890148,
-   "image": "wedding/img/wd-034.jpg"
+   "size": 39890148
   },
   {
    "id": 1035,
@@ -853,8 +819,7 @@
    "category": "wedding",
    "file": "wedding/wd-035.mp3",
    "duration": 2665,
-   "size": 56301074,
-   "image": "wedding/img/wd-035.jpg"
+   "size": 56301074
   },
   {
    "id": 1036,
@@ -864,8 +829,7 @@
    "category": "classic",
    "file": "wedding/wd-036.mp3",
    "duration": 1066,
-   "size": 27377190,
-   "image": "wedding/img/wd-036.jpg"
+   "size": 27377190
   },
   {
    "id": 1037,
@@ -875,8 +839,7 @@
    "category": "solo",
    "file": "wedding/wd-037.mp3",
    "duration": 254,
-   "size": 5105174,
-   "image": "wedding/img/wd-037.jpg"
+   "size": 5105174
   },
   {
    "id": 1038,
@@ -886,8 +849,7 @@
    "category": "mohori",
    "file": "wedding/wd-038.mp3",
    "duration": 672,
-   "size": 13735341,
-   "image": "wedding/img/wd-038.jpg"
+   "size": 13735341
   },
   {
    "id": 1039,
@@ -897,8 +859,7 @@
    "category": "classic",
    "file": "wedding/wd-039.mp3",
    "duration": 276,
-   "size": 9064919,
-   "image": "wedding/img/wd-039.jpg"
+   "size": 9064919
   },
   {
    "id": 1040,
@@ -908,8 +869,7 @@
    "category": "wedding",
    "file": "wedding/wd-040.mp3",
    "duration": 3116,
-   "size": 54423545,
-   "image": "wedding/img/wd-040.jpg"
+   "size": 54423545
   },
   {
    "id": 1041,
@@ -919,8 +879,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-041.mp3",
    "duration": 458,
-   "size": 14035074,
-   "image": "wedding/img/wd-041.jpg"
+   "size": 14035074
   },
   {
    "id": 1042,
@@ -930,8 +889,7 @@
    "category": "wedding",
    "file": "wedding/wd-042.mp3",
    "duration": 704,
-   "size": 11799404,
-   "image": "wedding/img/wd-042.jpg"
+   "size": 11799404
   },
   {
    "id": 1043,
@@ -941,8 +899,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-043.mp3",
    "duration": 1600,
-   "size": 31111585,
-   "image": "wedding/img/wd-043.jpg"
+   "size": 31111585
   },
   {
    "id": 1044,
@@ -952,8 +909,7 @@
    "category": "solo",
    "file": "wedding/wd-044.mp3",
    "duration": 115,
-   "size": 2151284,
-   "image": "wedding/img/wd-044.jpg"
+   "size": 2151284
   },
   {
    "id": 1045,
@@ -963,8 +919,7 @@
    "category": "classic",
    "file": "wedding/wd-045.mp3",
    "duration": 1757,
-   "size": 52810627,
-   "image": "wedding/img/wd-045.jpg"
+   "size": 52810627
   },
   {
    "id": 1046,
@@ -974,8 +929,7 @@
    "category": "classic",
    "file": "wedding/wd-046.mp3",
    "duration": 188,
-   "size": 6455626,
-   "image": "wedding/img/wd-046.jpg"
+   "size": 6455626
   },
   {
    "id": 1047,
@@ -985,8 +939,7 @@
    "category": "classic",
    "file": "wedding/wd-047.mp3",
    "duration": 336,
-   "size": 11290628,
-   "image": "wedding/img/wd-047.jpg"
+   "size": 11290628
   },
   {
    "id": 1048,
@@ -996,8 +949,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-048.mp3",
    "duration": 309,
-   "size": 8641170,
-   "image": "wedding/img/wd-048.jpg"
+   "size": 8641170
   },
   {
    "id": 1049,
@@ -1007,8 +959,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-049.mp3",
    "duration": 1571,
-   "size": 52139704,
-   "image": "wedding/img/wd-049.jpg"
+   "size": 52139704
   },
   {
    "id": 1050,
@@ -1018,8 +969,7 @@
    "category": "solo",
    "file": "wedding/wd-050.mp3",
    "duration": 112,
-   "size": 3479753,
-   "image": "wedding/img/wd-050.jpg"
+   "size": 3479753
   },
   {
    "id": 1051,
@@ -1029,8 +979,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-051.mp3",
    "duration": 223,
-   "size": 6647370,
-   "image": "wedding/img/wd-051.jpg"
+   "size": 6647370
   },
   {
    "id": 1052,
@@ -1040,8 +989,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-052.mp3",
    "duration": 1698,
-   "size": 51798250,
-   "image": "wedding/img/wd-052.jpg"
+   "size": 51798250
   },
   {
    "id": 1053,
@@ -1051,8 +999,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-053.mp3",
    "duration": 220,
-   "size": 6471376,
-   "image": "wedding/img/wd-053.jpg"
+   "size": 6471376
   },
   {
    "id": 1054,
@@ -1062,8 +1009,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-054.mp3",
    "duration": 885,
-   "size": 26257442,
-   "image": "wedding/img/wd-054.jpg"
+   "size": 26257442
   },
   {
    "id": 1055,
@@ -1073,8 +1019,7 @@
    "category": "classic",
    "file": "wedding/wd-055.mp3",
    "duration": 151,
-   "size": 2955811,
-   "image": "wedding/img/wd-055.jpg"
+   "size": 2955811
   },
   {
    "id": 1056,
@@ -1084,8 +1029,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-056.mp3",
    "duration": 1205,
-   "size": 27534337,
-   "image": "wedding/img/wd-056.jpg"
+   "size": 27534337
   },
   {
    "id": 1057,
@@ -1095,8 +1039,7 @@
    "category": "wedding",
    "file": "wedding/wd-057.mp3",
    "duration": 272,
-   "size": 6024377,
-   "image": "wedding/img/wd-057.jpg"
+   "size": 6024377
   },
   {
    "id": 1058,
@@ -1106,8 +1049,7 @@
    "category": "classic",
    "file": "wedding/wd-058.mp3",
    "duration": 222,
-   "size": 6950500,
-   "image": "wedding/img/wd-058.jpg"
+   "size": 6950500
   },
   {
    "id": 1059,
@@ -1117,8 +1059,7 @@
    "category": "classic",
    "file": "wedding/wd-059.mp3",
    "duration": 1652,
-   "size": 49718307,
-   "image": "wedding/img/wd-059.jpg"
+   "size": 49718307
   },
   {
    "id": 1060,
@@ -1128,8 +1069,7 @@
    "category": "classic",
    "file": "wedding/wd-060.mp3",
    "duration": 272,
-   "size": 9160141,
-   "image": "wedding/img/wd-060.jpg"
+   "size": 9160141
   },
   {
    "id": 1061,
@@ -1139,8 +1079,7 @@
    "category": "wedding",
    "file": "wedding/wd-061.mp3",
    "duration": 229,
-   "size": 4235814,
-   "image": "wedding/img/wd-061.jpg"
+   "size": 4235814
   },
   {
    "id": 1062,
@@ -1150,8 +1089,7 @@
    "category": "classic",
    "file": "wedding/wd-062.mp3",
    "duration": 396,
-   "size": 8064455,
-   "image": "wedding/img/wd-062.jpg"
+   "size": 8064455
   },
   {
    "id": 1063,
@@ -1161,8 +1099,7 @@
    "category": "wedding",
    "file": "wedding/wd-063.mp3",
    "duration": 348,
-   "size": 6796775,
-   "image": "wedding/img/wd-063.jpg"
+   "size": 6796775
   },
   {
    "id": 1064,
@@ -1172,8 +1109,7 @@
    "category": "classic",
    "file": "wedding/wd-064.mp3",
    "duration": 152,
-   "size": 3020180,
-   "image": "wedding/img/wd-064.jpg"
+   "size": 3020180
   },
   {
    "id": 1065,
@@ -1183,8 +1119,7 @@
    "category": "solo",
    "file": "wedding/wd-065.mp3",
    "duration": 66,
-   "size": 1284931,
-   "image": "wedding/img/wd-065.jpg"
+   "size": 1284931
   },
   {
    "id": 1066,
@@ -1194,8 +1129,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-066.mp3",
    "duration": 482,
-   "size": 11610595,
-   "image": "wedding/img/wd-066.jpg"
+   "size": 11610595
   },
   {
    "id": 1067,
@@ -1205,8 +1139,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-067.mp3",
    "duration": 2922,
-   "size": 81954353,
-   "image": "wedding/img/wd-067.jpg"
+   "size": 81954353
   },
   {
    "id": 1068,
@@ -1216,8 +1149,7 @@
    "category": "wedding",
    "file": "wedding/wd-068.mp3",
    "duration": 342,
-   "size": 9762183,
-   "image": "wedding/img/wd-068.jpg"
+   "size": 9762183
   },
   {
    "id": 1069,
@@ -1227,8 +1159,7 @@
    "category": "solo",
    "file": "wedding/wd-069.mp3",
    "duration": 122,
-   "size": 2183334,
-   "image": "wedding/img/wd-069.jpg"
+   "size": 2183334
   },
   {
    "id": 1070,
@@ -1238,8 +1169,7 @@
    "category": "classic",
    "file": "wedding/wd-070.mp3",
    "duration": 974,
-   "size": 18878478,
-   "image": "wedding/img/wd-070.jpg"
+   "size": 18878478
   },
   {
    "id": 1071,
@@ -1249,8 +1179,7 @@
    "category": "classic",
    "file": "wedding/wd-071.mp3",
    "duration": 1849,
-   "size": 53730815,
-   "image": "wedding/img/wd-071.jpg"
+   "size": 53730815
   },
   {
    "id": 1072,
@@ -1260,8 +1189,7 @@
    "category": "wedding",
    "file": "wedding/wd-072.mp3",
    "duration": 791,
-   "size": 18127823,
-   "image": "wedding/img/wd-072.jpg"
+   "size": 18127823
   },
   {
    "id": 1073,
@@ -1271,8 +1199,7 @@
    "category": "solo",
    "file": "wedding/wd-073.mp3",
    "duration": 191,
-   "size": 5620159,
-   "image": "wedding/img/wd-073.jpg"
+   "size": 5620159
   },
   {
    "id": 1074,
@@ -1282,8 +1209,7 @@
    "category": "classic",
    "file": "wedding/wd-074.mp3",
    "duration": 234,
-   "size": 7348027,
-   "image": "wedding/img/wd-074.jpg"
+   "size": 7348027
   },
   {
    "id": 1075,
@@ -1293,8 +1219,7 @@
    "category": "classic",
    "file": "wedding/wd-075.mp3",
    "duration": 567,
-   "size": 12220517,
-   "image": "wedding/img/wd-075.jpg"
+   "size": 12220517
   },
   {
    "id": 1076,
@@ -1304,8 +1229,7 @@
    "category": "classic",
    "file": "wedding/wd-076.mp3",
    "duration": 1359,
-   "size": 35292465,
-   "image": "wedding/img/wd-076.jpg"
+   "size": 35292465
   },
   {
    "id": 1077,
@@ -1315,8 +1239,7 @@
    "category": "wedding",
    "file": "wedding/wd-077.mp3",
    "duration": 251,
-   "size": 4133651,
-   "image": "wedding/img/wd-077.jpg"
+   "size": 4133651
   },
   {
    "id": 1078,
@@ -1326,8 +1249,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-078.mp3",
    "duration": 140,
-   "size": 2381527,
-   "image": "wedding/img/wd-078.jpg"
+   "size": 2381527
   },
   {
    "id": 1079,
@@ -1337,8 +1259,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-079.mp3",
    "duration": 367,
-   "size": 8186792,
-   "image": "wedding/img/wd-079.jpg"
+   "size": 8186792
   },
   {
    "id": 1080,
@@ -1348,8 +1269,7 @@
    "category": "solo",
    "file": "wedding/wd-080.mp3",
    "duration": 97,
-   "size": 1753642,
-   "image": "wedding/img/wd-080.jpg"
+   "size": 1753642
   },
   {
    "id": 1081,
@@ -1359,8 +1279,7 @@
    "category": "solo",
    "file": "wedding/wd-081.mp3",
    "duration": 283,
-   "size": 9565095,
-   "image": "wedding/img/wd-081.jpg"
+   "size": 9565095
   },
   {
    "id": 1082,
@@ -1370,8 +1289,7 @@
    "category": "solo",
    "file": "wedding/wd-082.mp3",
    "duration": 231,
-   "size": 4778258,
-   "image": "wedding/img/wd-082.jpg"
+   "size": 4778258
   },
   {
    "id": 1083,
@@ -1381,8 +1299,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-083.mp3",
    "duration": 479,
-   "size": 9813227,
-   "image": "wedding/img/wd-083.jpg"
+   "size": 9813227
   },
   {
    "id": 1084,
@@ -1392,8 +1309,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-084.mp3",
    "duration": 216,
-   "size": 6966769,
-   "image": "wedding/img/wd-084.jpg"
+   "size": 6966769
   },
   {
    "id": 1088,
@@ -1403,8 +1319,7 @@
    "category": "wedding",
    "file": "wedding/wd-088.mp3",
    "duration": 202,
-   "size": 3315748,
-   "image": "wedding/img/wd-088.jpg"
+   "size": 3315748
   },
   {
    "id": 1089,
@@ -1414,8 +1329,7 @@
    "category": "wedding",
    "file": "wedding/wd-089.mp3",
    "duration": 387,
-   "size": 6250895,
-   "image": "wedding/img/wd-089.jpg"
+   "size": 6250895
   },
   {
    "id": 1098,
@@ -1425,8 +1339,7 @@
    "category": "wedding",
    "file": "wedding/wd-098.mp3",
    "duration": 388,
-   "size": 6224883,
-   "image": "wedding/img/wd-098.jpg"
+   "size": 6224883
   },
   {
    "id": 1099,
@@ -1436,8 +1349,7 @@
    "category": "wedding",
    "file": "wedding/wd-099.mp3",
    "duration": 249,
-   "size": 4066681,
-   "image": "wedding/img/wd-099.jpg"
+   "size": 4066681
   },
   {
    "id": 1100,
@@ -1447,8 +1359,7 @@
    "category": "wedding",
    "file": "wedding/wd-100.mp3",
    "duration": 228,
-   "size": 3722457,
-   "image": "wedding/img/wd-100.jpg"
+   "size": 3722457
   },
   {
    "id": 1104,
@@ -1458,8 +1369,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-104.mp3",
    "duration": 244,
-   "size": 3953326,
-   "image": "wedding/img/wd-104.jpg"
+   "size": 3953326
   },
   {
    "id": 1105,
@@ -1469,8 +1379,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-105.mp3",
    "duration": 395,
-   "size": 6407920,
-   "image": "wedding/img/wd-105.jpg"
+   "size": 6407920
   },
   {
    "id": 1106,
@@ -1480,8 +1389,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-106.mp3",
    "duration": 482,
-   "size": 7785413,
-   "image": "wedding/img/wd-106.jpg"
+   "size": 7785413
   },
   {
    "id": 1107,
@@ -1491,8 +1399,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-107.mp3",
    "duration": 273,
-   "size": 4444018,
-   "image": "wedding/img/wd-107.jpg"
+   "size": 4444018
   },
   {
    "id": 1108,
@@ -1502,8 +1409,7 @@
    "category": "wedding",
    "file": "wedding/wd-108.mp3",
    "duration": 249,
-   "size": 4060547,
-   "image": "wedding/img/wd-108.jpg"
+   "size": 4060547
   },
   {
    "id": 1109,
@@ -1513,8 +1419,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-109.mp3",
    "duration": 431,
-   "size": 6947058,
-   "image": "wedding/img/wd-109.jpg"
+   "size": 6947058
   },
   {
    "id": 1110,
@@ -1524,8 +1429,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-110.mp3",
    "duration": 381,
-   "size": 6142576,
-   "image": "wedding/img/wd-110.jpg"
+   "size": 6142576
   },
   {
    "id": 1111,
@@ -1535,8 +1439,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-111.mp3",
    "duration": 287,
-   "size": 4671638,
-   "image": "wedding/img/wd-111.jpg"
+   "size": 4671638
   },
   {
    "id": 1112,
@@ -1546,8 +1449,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-112.mp3",
    "duration": 335,
-   "size": 5438466,
-   "image": "wedding/img/wd-112.jpg"
+   "size": 5438466
   },
   {
    "id": 1113,
@@ -1557,8 +1459,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-113.mp3",
    "duration": 319,
-   "size": 5159074,
-   "image": "wedding/img/wd-113.jpg"
+   "size": 5159074
   },
   {
    "id": 1114,
@@ -1568,8 +1469,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-114.mp3",
    "duration": 356,
-   "size": 5781756,
-   "image": "wedding/img/wd-114.jpg"
+   "size": 5781756
   },
   {
    "id": 1115,
@@ -1579,8 +1479,7 @@
    "category": "weddingSong",
    "file": "wedding/wd-115.mp3",
    "duration": 366,
-   "size": 5919235,
-   "image": "wedding/img/wd-115.jpg"
+   "size": 5919235
   },
   {
    "id": 1116,
@@ -1590,8 +1489,7 @@
    "category": "wedding",
    "file": "wedding/wd-116.mp3",
    "duration": 1390,
-   "size": 22253355,
-   "image": "wedding/img/wd-116.jpg"
+   "size": 22253355
   },
   {
    "id": 1117,
@@ -1601,8 +1499,7 @@
    "category": "solo",
    "file": "wedding/wd-117.mp3",
    "duration": 269,
-   "size": 4386006,
-   "image": "wedding/img/wd-117.jpg"
+   "size": 4386006
   },
   {
    "id": 1118,
@@ -1612,8 +1509,7 @@
    "category": "wedding",
    "file": "wedding/wd-118.mp3",
    "duration": 928,
-   "size": 14893488,
-   "image": "wedding/img/wd-118.jpg"
+   "size": 14893488
   },
   {
    "id": 1119,
@@ -1623,8 +1519,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-119.mp3",
    "duration": 543,
-   "size": 8743273,
-   "image": "wedding/img/wd-119.jpg"
+   "size": 8743273
   },
   {
    "id": 1121,
@@ -1634,8 +1529,7 @@
    "category": "wedding",
    "file": "wedding/wd-121.mp3",
    "duration": 1382,
-   "size": 22173967,
-   "image": "wedding/img/wd-121.jpg"
+   "size": 22173967
   },
   {
    "id": 1128,
@@ -1645,8 +1539,7 @@
    "category": "solo",
    "file": "wedding/wd-128.mp3",
    "duration": 196,
-   "size": 3176332,
-   "image": "wedding/img/wd-128.jpg"
+   "size": 3176332
   },
   {
    "id": 1130,
@@ -1696,8 +1589,7 @@
    "category": "classic",
    "file": "wedding/wd-136.mp3",
    "duration": 198,
-   "size": 3205056,
-   "image": "wedding/img/wd-136.jpg"
+   "size": 3205056
   },
   {
    "id": 1137,
@@ -1707,8 +1599,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-137.mp3",
    "duration": 547,
-   "size": 8807988,
-   "image": "wedding/img/wd-137.jpg"
+   "size": 8807988
   },
   {
    "id": 1138,
@@ -1718,8 +1609,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-138.mp3",
    "duration": 139,
-   "size": 2247535,
-   "image": "wedding/img/wd-138.jpg"
+   "size": 2247535
   },
   {
    "id": 1139,
@@ -1729,8 +1619,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-139.mp3",
    "duration": 2334,
-   "size": 37361219,
-   "image": "wedding/img/wd-139.jpg"
+   "size": 37361219
   },
   {
    "id": 1140,
@@ -1740,8 +1629,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-140.mp3",
    "duration": 310,
-   "size": 5032834,
-   "image": "wedding/img/wd-140.jpg"
+   "size": 5032834
   },
   {
    "id": 1141,
@@ -1751,8 +1639,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-141.mp3",
    "duration": 215,
-   "size": 3488241,
-   "image": "wedding/img/wd-141.jpg"
+   "size": 3488241
   },
   {
    "id": 1142,
@@ -1762,8 +1649,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-142.mp3",
    "duration": 127,
-   "size": 2046234,
-   "image": "wedding/img/wd-142.jpg"
+   "size": 2046234
   },
   {
    "id": 1143,
@@ -1773,8 +1659,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-143.mp3",
    "duration": 519,
-   "size": 8379914,
-   "image": "wedding/img/wd-143.jpg"
+   "size": 8379914
   },
   {
    "id": 1144,
@@ -1784,8 +1669,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-144.mp3",
    "duration": 310,
-   "size": 4999008,
-   "image": "wedding/img/wd-144.jpg"
+   "size": 4999008
   },
   {
    "id": 1145,
@@ -1795,8 +1679,7 @@
    "category": "pinpeat",
    "file": "wedding/wd-145.mp3",
    "duration": 341,
-   "size": 5537555,
-   "image": "wedding/img/wd-145.jpg"
+   "size": 5537555
   }
  ]
 }
